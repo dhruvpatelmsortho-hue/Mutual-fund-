@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28 21:58 UTC",
+  "generatedAt": "2026-11-29 02:51 UTC",
   "indices": [
     {
       "name": "BSE Sensex",
@@ -93,14 +93,14 @@
       "name": "DSP Small Cap Fund - Direct Plan - Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 107.38,
-      "todayDate": "2026-11-26",
+      "todayNav": 107.33,
+      "todayDate": "2026-11-27",
       "ath": 161.38,
-      "fromAth": -33.46,
+      "fromAth": -33.49,
       "isAth": false,
-      "r1y": -2.62,
-      "r2y": -0.79,
-      "r2yCagr": -0.4
+      "r1y": -2.67,
+      "r2y": -0.82,
+      "r2yCagr": -0.41
     },
     {
       "name": "Franklin India Focused Equity Fund Direct Growth",
