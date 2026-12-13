@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12 19:11 UTC",
+  "generatedAt": "2026-12-13 08:20 UTC",
   "indices": [
     {
       "name": "BSE Sensex",
@@ -183,7 +183,15 @@
     {
       "name": "ICICI Prudential Flexicap Fund Direct Growth",
       "type": "INDIAN",
-      "error": true
+      "error": false,
+      "todayNav": 20.52,
+      "todayDate": "2026-12-10",
+      "ath": 20.53,
+      "fromAth": -0.05,
+      "isAth": true,
+      "r1y": 4.64,
+      "r2y": 12.76,
+      "r2yCagr": 6.19
     },
     {
       "name": "ICICI Prudential Bluechip Fund Direct Plan - Growth",
