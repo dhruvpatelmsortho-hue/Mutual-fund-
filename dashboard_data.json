@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-16 06:14 UTC",
+  "generatedAt": "2026-12-16 17:42 UTC",
   "indices": [
     {
       "name": "BSE Sensex",
       "ticker": "^BSESN",
       "error": false,
-      "level": 83998.79,
+      "level": 83528.36,
       "date": "2026-12-16",
       "ath": 85836.12,
-      "fromAth": -2.14,
+      "fromAth": -2.69,
       "isAth": true,
-      "r1y": -0.8,
-      "r2y": 2.75,
-      "r2yCagr": 1.37
+      "r1y": -1.36,
+      "r2y": 2.18,
+      "r2yCagr": 1.08
     },
     {
       "name": "Nifty 50",
       "ticker": "^NSEI",
       "error": false,
-      "level": 25782.3,
+      "level": 25666.7,
       "date": "2026-12-16",
       "ath": 26328.55,
-      "fromAth": -2.07,
+      "fromAth": -2.51,
       "isAth": true,
-      "r1y": -0.3,
-      "r2y": 4.52,
-      "r2yCagr": 2.23
+      "r1y": -0.75,
+      "r2y": 4.05,
+      "r2yCagr": 2.0
     },
     {
       "name": "Nifty Midcap 100",
@@ -171,14 +171,14 @@
       "name": "ICICI Prudential Business Cycle Fund Direct Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 27.68,
-      "todayDate": "2026-12-14",
+      "todayNav": 27.67,
+      "todayDate": "2026-12-15",
       "ath": 28.05,
-      "fromAth": -1.32,
+      "fromAth": -1.35,
       "isAth": true,
-      "r1y": 1.58,
-      "r2y": 13.3,
-      "r2yCagr": 6.44
+      "r1y": 1.54,
+      "r2y": 13.36,
+      "r2yCagr": 6.47
     },
     {
       "name": "ICICI Prudential Flexicap Fund Direct Growth",
