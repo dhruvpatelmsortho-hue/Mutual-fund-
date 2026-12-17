@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-17 11:23 UTC",
+  "generatedAt": "2026-12-17 17:29 UTC",
   "indices": [
     {
       "name": "BSE Sensex",
       "ticker": "^BSESN",
       "error": false,
-      "level": 83586.55,
+      "level": 83527.41,
       "date": "2026-12-17",
       "ath": 85836.12,
-      "fromAth": -2.62,
+      "fromAth": -2.69,
       "isAth": true,
-      "r1y": -1.15,
-      "r2y": 3.6,
-      "r2yCagr": 1.78
+      "r1y": -1.22,
+      "r2y": 3.52,
+      "r2yCagr": 1.75
     },
     {
       "name": "Nifty 50",
