@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-16 23:40 UTC",
+  "generatedAt": "2026-12-17 04:04 UTC",
   "indices": [
     {
       "name": "BSE Sensex",
       "ticker": "^BSESN",
       "error": false,
-      "level": 84459.91,
-      "date": "2026-12-15",
+      "level": 83159.94,
+      "date": "2026-12-17",
       "ath": 85836.12,
-      "fromAth": -1.6,
+      "fromAth": -3.12,
       "isAth": true,
-      "r1y": -0.88,
-      "r2y": 3.32,
-      "r2yCagr": 1.64
+      "r1y": -1.66,
+      "r2y": 3.07,
+      "r2yCagr": 1.52
     },
     {
       "name": "Nifty 50",
       "ticker": "^NSEI",
       "error": false,
-      "level": 25900.6,
-      "date": "2026-12-15",
+      "level": 25487.2,
+      "date": "2026-12-17",
       "ath": 26328.55,
-      "fromAth": -1.63,
+      "fromAth": -3.2,
       "isAth": true,
-      "r1y": -0.49,
-      "r2y": 5.0,
-      "r2yCagr": 2.47
+      "r1y": -1.28,
+      "r2y": 4.73,
+      "r2yCagr": 2.34
     },
     {
       "name": "Nifty Midcap 100",
@@ -132,27 +132,27 @@
       "name": "HDFC Flexi Cap Fund - Direct Plan - Growth Option",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 2478.87,
-      "todayDate": "2026-12-15",
+      "todayNav": 2460.51,
+      "todayDate": "2026-12-16",
       "ath": 2478.87,
-      "fromAth": 0.0,
+      "fromAth": -0.74,
       "isAth": true,
-      "r1y": 9.27,
-      "r2y": 18.8,
-      "r2yCagr": 9.0
+      "r1y": 9.32,
+      "r2y": 17.92,
+      "r2yCagr": 8.59
     },
     {
       "name": "HDFC Mid-Cap Opportunities Fund - Direct Plan - Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 234.71,
-      "todayDate": "2026-12-15",
+      "todayNav": 233.56,
+      "todayDate": "2026-12-16",
       "ath": 237.63,
-      "fromAth": -1.23,
+      "fromAth": -1.71,
       "isAth": true,
-      "r1y": 4.89,
-      "r2y": 9.61,
-      "r2yCagr": 4.7
+      "r1y": 4.99,
+      "r2y": 9.07,
+      "r2yCagr": 4.44
     },
     {
       "name": "HDFC Value Fund - Direct Plan - Growth",
