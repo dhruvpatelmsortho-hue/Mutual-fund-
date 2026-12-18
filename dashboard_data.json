@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-18 01:07 UTC",
+  "generatedAt": "2026-12-18 07:35 UTC",
   "indices": [
     {
       "name": "BSE Sensex",
       "ticker": "^BSESN",
       "error": false,
-      "level": 83537.32,
-      "date": "2026-12-16",
+      "level": 83741.04,
+      "date": "2026-12-18",
       "ath": 85836.12,
-      "fromAth": -2.68,
+      "fromAth": -2.44,
       "isAth": true,
-      "r1y": -1.35,
-      "r2y": 2.19,
-      "r2yCagr": 1.09
+      "r1y": -0.88,
+      "r2y": 4.44,
+      "r2yCagr": 2.2
     },
     {
       "name": "Nifty 50",
       "ticker": "^NSEI",
       "error": false,
-      "level": 25666.7,
-      "date": "2026-12-16",
+      "level": 25742.25,
+      "date": "2026-12-18",
       "ath": 26328.55,
-      "fromAth": -2.51,
+      "fromAth": -2.23,
       "isAth": true,
-      "r1y": -0.75,
-      "r2y": 4.05,
-      "r2yCagr": 2.0
+      "r1y": -0.28,
+      "r2y": 6.38,
+      "r2yCagr": 3.14
     },
     {
       "name": "Nifty Midcap 100",
@@ -33,7 +33,6 @@
     },
     {
       "name": "Nifty Smallcap 100",
-      "ticker": "^CNXSC",
       "error": true
     }
   ],
@@ -120,14 +119,14 @@
       "name": "Franklin India Smaller Companies Fund Direct Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 72.05,
-      "todayDate": "2026-12-16",
+      "todayNav": 74.8,
+      "todayDate": "2026-12-17",
       "ath": 84.46,
-      "fromAth": -14.69,
+      "fromAth": -11.44,
       "isAth": false,
-      "r1y": 3.44,
-      "r2y": 27.6,
-      "r2yCagr": 12.96
+      "r1y": 8.47,
+      "r2y": 33.54,
+      "r2yCagr": 15.56
     },
     {
       "name": "HDFC Flexi Cap Fund - Direct Plan - Growth Option",
@@ -146,14 +145,14 @@
       "name": "HDFC Mid-Cap Opportunities Fund - Direct Plan - Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 233.56,
-      "todayDate": "2026-12-16",
+      "todayNav": 234.3,
+      "todayDate": "2026-12-17",
       "ath": 237.63,
-      "fromAth": -1.71,
+      "fromAth": -1.4,
       "isAth": true,
-      "r1y": 4.99,
-      "r2y": 9.07,
-      "r2yCagr": 4.44
+      "r1y": 5.54,
+      "r2y": 10.4,
+      "r2yCagr": 5.07
     },
     {
       "name": "HDFC Value Fund - Direct Plan - Growth",
@@ -172,14 +171,14 @@
       "name": "ICICI Prudential Business Cycle Fund Direct Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 27.46,
-      "todayDate": "2026-12-16",
+      "todayNav": 27.44,
+      "todayDate": "2026-12-17",
       "ath": 28.05,
-      "fromAth": -2.1,
+      "fromAth": -2.17,
       "isAth": true,
-      "r1y": 1.37,
-      "r2y": 12.49,
-      "r2yCagr": 6.06
+      "r1y": 1.67,
+      "r2y": 13.86,
+      "r2yCagr": 6.7
     },
     {
       "name": "ICICI Prudential Flexicap Fund Direct Growth",
@@ -276,40 +275,40 @@
       "name": "Parag Parikh Flexi Cap Fund Direct Plan - Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 95.9,
-      "todayDate": "2026-12-16",
+      "todayNav": 96.44,
+      "todayDate": "2026-12-17",
       "ath": 97.79,
-      "fromAth": -1.93,
+      "fromAth": -1.37,
       "isAth": true,
-      "r1y": 1.55,
-      "r2y": 6.97,
-      "r2yCagr": 3.43
+      "r1y": 2.49,
+      "r2y": 8.2,
+      "r2yCagr": 4.02
     },
     {
       "name": "SBI Focused Equity Fund Direct Plan - Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 123.39,
-      "todayDate": "2026-12-16",
+      "todayNav": 122.52,
+      "todayDate": "2026-12-17",
       "ath": 159.88,
-      "fromAth": -22.82,
+      "fromAth": -23.37,
       "isAth": false,
-      "r1y": -13.11,
-      "r2y": -22.66,
-      "r2yCagr": -12.06
+      "r1y": -13.75,
+      "r2y": -22.69,
+      "r2yCagr": -12.07
     },
     {
       "name": "Tata Value Fund Direct Plan - Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 409.84,
-      "todayDate": "2026-12-16",
+      "todayNav": 410.87,
+      "todayDate": "2026-12-17",
       "ath": 426.51,
-      "fromAth": -3.91,
+      "fromAth": -3.67,
       "isAth": true,
-      "r1y": 1.51,
-      "r2y": 0.91,
-      "r2yCagr": 0.46
+      "r1y": 2.28,
+      "r2y": 2.46,
+      "r2yCagr": 1.22
     },
     {
       "name": "Mirae Asset NYSE FANG+ ETF FoF Direct Growth",
