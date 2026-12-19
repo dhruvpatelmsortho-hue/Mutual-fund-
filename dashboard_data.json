@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19 03:21 UTC",
+  "generatedAt": "2026-12-19 09:46 UTC",
   "indices": [
     {
       "name": "BSE Sensex",
@@ -120,14 +120,14 @@
       "name": "Franklin India Smaller Companies Fund Direct Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 74.8,
-      "todayDate": "2026-12-17",
+      "todayNav": 75.45,
+      "todayDate": "2026-12-18",
       "ath": 84.46,
-      "fromAth": -11.44,
+      "fromAth": -10.67,
       "isAth": false,
-      "r1y": 8.47,
-      "r2y": 33.54,
-      "r2yCagr": 15.56
+      "r1y": 9.03,
+      "r2y": 34.98,
+      "r2yCagr": 16.18
     },
     {
       "name": "HDFC Flexi Cap Fund - Direct Plan - Growth Option",
@@ -172,14 +172,14 @@
       "name": "ICICI Prudential Business Cycle Fund Direct Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 27.44,
-      "todayDate": "2026-12-17",
+      "todayNav": 27.36,
+      "todayDate": "2026-12-18",
       "ath": 28.05,
-      "fromAth": -2.17,
+      "fromAth": -2.46,
       "isAth": true,
-      "r1y": 1.67,
-      "r2y": 13.86,
-      "r2yCagr": 6.7
+      "r1y": 1.56,
+      "r2y": 14.33,
+      "r2yCagr": 6.93
     },
     {
       "name": "ICICI Prudential Flexicap Fund Direct Growth",
@@ -276,27 +276,27 @@
       "name": "Parag Parikh Flexi Cap Fund Direct Plan - Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 96.44,
-      "todayDate": "2026-12-17",
+      "todayNav": 96.53,
+      "todayDate": "2026-12-18",
       "ath": 97.79,
-      "fromAth": -1.37,
+      "fromAth": -1.28,
       "isAth": true,
-      "r1y": 2.49,
-      "r2y": 8.2,
-      "r2yCagr": 4.02
+      "r1y": 2.51,
+      "r2y": 9.5,
+      "r2yCagr": 4.64
     },
     {
       "name": "SBI Focused Equity Fund Direct Plan - Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 122.52,
-      "todayDate": "2026-12-17",
+      "todayNav": 123.15,
+      "todayDate": "2026-12-18",
       "ath": 159.88,
-      "fromAth": -23.37,
+      "fromAth": -22.97,
       "isAth": false,
-      "r1y": -13.75,
-      "r2y": -22.69,
-      "r2yCagr": -12.07
+      "r1y": -13.8,
+      "r2y": -22.02,
+      "r2yCagr": -11.7
     },
     {
       "name": "Tata Value Fund Direct Plan - Growth",
