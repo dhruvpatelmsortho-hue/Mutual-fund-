@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-22 01:08 UTC",
+  "generatedAt": "2026-12-22 08:17 UTC",
   "indices": [
     {
       "name": "BSE Sensex",
       "ticker": "^BSESN",
       "error": false,
-      "level": 83654.4,
-      "date": "2026-12-18",
+      "level": 82394.52,
+      "date": "2026-12-22",
       "ath": 85836.12,
-      "fromAth": -2.54,
+      "fromAth": -4.01,
       "isAth": true,
-      "r1y": -0.98,
-      "r2y": 4.33,
-      "r2yCagr": 2.14
+      "r1y": -3.71,
+      "r2y": 4.91,
+      "r2yCagr": 2.42
     },
     {
       "name": "Nifty 50",
       "ticker": "^NSEI",
       "error": false,
-      "level": 25728.55,
-      "date": "2026-12-18",
+      "level": 25336.5,
+      "date": "2026-12-22",
       "ath": 26328.55,
-      "fromAth": -2.28,
+      "fromAth": -3.77,
       "isAth": true,
-      "r1y": -0.34,
-      "r2y": 6.32,
-      "r2yCagr": 3.11
+      "r1y": -3.19,
+      "r2y": 6.66,
+      "r2yCagr": 3.28
     },
     {
       "name": "Nifty Midcap 100",
@@ -120,14 +120,14 @@
       "name": "Franklin India Smaller Companies Fund Direct Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 75.45,
-      "todayDate": "2026-12-18",
+      "todayNav": 76.65,
+      "todayDate": "2026-12-21",
       "ath": 84.46,
-      "fromAth": -10.67,
+      "fromAth": -9.25,
       "isAth": false,
-      "r1y": 9.03,
-      "r2y": 34.98,
-      "r2yCagr": 16.18
+      "r1y": 9.48,
+      "r2y": 41.77,
+      "r2yCagr": 19.07
     },
     {
       "name": "HDFC Flexi Cap Fund - Direct Plan - Growth Option",
@@ -146,14 +146,14 @@
       "name": "HDFC Mid-Cap Opportunities Fund - Direct Plan - Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 235.82,
-      "todayDate": "2026-12-18",
+      "todayNav": 232.95,
+      "todayDate": "2026-12-21",
       "ath": 237.63,
-      "fromAth": -0.76,
+      "fromAth": -1.97,
       "isAth": true,
-      "r1y": 6.16,
-      "r2y": 11.77,
-      "r2yCagr": 5.72
+      "r1y": 3.31,
+      "r2y": 12.7,
+      "r2yCagr": 6.16
     },
     {
       "name": "HDFC Value Fund - Direct Plan - Growth",
@@ -172,14 +172,14 @@
       "name": "ICICI Prudential Business Cycle Fund Direct Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 27.36,
-      "todayDate": "2026-12-18",
+      "todayNav": 27.18,
+      "todayDate": "2026-12-21",
       "ath": 28.05,
-      "fromAth": -2.46,
+      "fromAth": -3.1,
       "isAth": true,
-      "r1y": 1.56,
-      "r2y": 14.33,
-      "r2yCagr": 6.93
+      "r1y": -0.22,
+      "r2y": 15.91,
+      "r2yCagr": 7.66
     },
     {
       "name": "ICICI Prudential Flexicap Fund Direct Growth",
@@ -276,27 +276,27 @@
       "name": "Parag Parikh Flexi Cap Fund Direct Plan - Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 96.53,
-      "todayDate": "2026-12-18",
+      "todayNav": 96.42,
+      "todayDate": "2026-12-21",
       "ath": 97.79,
-      "fromAth": -1.28,
+      "fromAth": -1.4,
       "isAth": true,
-      "r1y": 2.51,
-      "r2y": 9.5,
-      "r2yCagr": 4.64
+      "r1y": 1.55,
+      "r2y": 10.98,
+      "r2yCagr": 5.35
     },
     {
       "name": "SBI Focused Equity Fund Direct Plan - Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 123.15,
-      "todayDate": "2026-12-18",
+      "todayNav": 123.14,
+      "todayDate": "2026-12-21",
       "ath": 159.88,
-      "fromAth": -22.97,
+      "fromAth": -22.98,
       "isAth": false,
-      "r1y": -13.8,
-      "r2y": -22.02,
-      "r2yCagr": -11.7
+      "r1y": -16.08,
+      "r2y": -19.35,
+      "r2yCagr": -10.19
     },
     {
       "name": "Tata Value Fund Direct Plan - Growth",
