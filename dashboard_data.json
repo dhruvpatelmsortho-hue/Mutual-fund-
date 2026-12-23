@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 21:46 UTC",
+  "generatedAt": "2026-12-23 01:54 UTC",
   "indices": [
     {
       "name": "BSE Sensex",
@@ -133,14 +133,14 @@
       "name": "HDFC Flexi Cap Fund - Direct Plan - Growth Option",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 2447.83,
-      "todayDate": "2026-12-21",
+      "todayNav": 2434.44,
+      "todayDate": "2026-12-22",
       "ath": 2478.87,
-      "fromAth": -1.25,
+      "fromAth": -1.79,
       "isAth": true,
-      "r1y": 7.91,
-      "r2y": 21.3,
-      "r2yCagr": 10.14
+      "r1y": 7.32,
+      "r2y": 20.06,
+      "r2yCagr": 9.57
     },
     {
       "name": "HDFC Mid-Cap Opportunities Fund - Direct Plan - Growth",
