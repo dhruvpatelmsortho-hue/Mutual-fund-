@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-24 09:42 UTC",
+  "generatedAt": "2026-12-24 16:57 UTC",
   "indices": [
     {
       "name": "BSE Sensex",
       "ticker": "^BSESN",
       "error": false,
-      "level": 82207.46,
+      "level": 82141.19,
       "date": "2026-12-24",
       "ath": 85836.12,
-      "fromAth": -4.23,
+      "fromAth": -4.3,
       "isAth": true,
-      "r1y": -3.75,
-      "r2y": 4.76,
-      "r2yCagr": 2.35
+      "r1y": -3.83,
+      "r2y": 4.67,
+      "r2yCagr": 2.31
     },
     {
       "name": "Nifty 50",
       "ticker": "^NSEI",
       "error": false,
-      "level": 25256.05,
+      "level": 25280.4,
       "date": "2026-12-24",
       "ath": 26328.55,
-      "fromAth": -4.07,
+      "fromAth": -3.98,
       "isAth": true,
-      "r1y": -3.39,
-      "r2y": 6.44,
-      "r2yCagr": 3.17
+      "r1y": -3.3,
+      "r2y": 6.54,
+      "r2yCagr": 3.22
     },
     {
       "name": "Nifty Midcap 100",
