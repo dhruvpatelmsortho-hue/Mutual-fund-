@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25 09:44 UTC",
+  "generatedAt": "2026-12-25 16:57 UTC",
   "indices": [
     {
       "name": "BSE Sensex",
@@ -276,14 +276,14 @@
       "name": "Parag Parikh Flexi Cap Fund Direct Plan - Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 96.32,
-      "todayDate": "2026-12-23",
+      "todayNav": 95.64,
+      "todayDate": "2026-12-24",
       "ath": 97.79,
-      "fromAth": -1.49,
+      "fromAth": -2.19,
       "isAth": true,
-      "r1y": 1.04,
-      "r2y": 10.17,
-      "r2yCagr": 4.96
+      "r1y": 0.31,
+      "r2y": 9.38,
+      "r2yCagr": 4.59
     },
     {
       "name": "SBI Focused Equity Fund Direct Plan - Growth",
