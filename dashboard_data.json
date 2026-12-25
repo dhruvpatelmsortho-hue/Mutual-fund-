@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24 21:49 UTC",
+  "generatedAt": "2026-12-25 02:01 UTC",
   "indices": [
     {
       "name": "BSE Sensex",
@@ -42,27 +42,27 @@
       "name": "Axis ELSS Tax Saver Direct Plan-Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 119.07,
-      "todayDate": "2026-12-23",
+      "todayNav": 118.06,
+      "todayDate": "2026-12-24",
       "ath": 120.06,
-      "fromAth": -0.83,
+      "fromAth": -1.67,
       "isAth": true,
-      "r1y": 7.42,
-      "r2y": 13.47,
-      "r2yCagr": 6.52
+      "r1y": 6.7,
+      "r2y": 12.69,
+      "r2yCagr": 6.16
     },
     {
       "name": "Axis Large Cap Fund - Direct Plan - Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 75.27,
-      "todayDate": "2026-12-23",
+      "todayNav": 74.58,
+      "todayDate": "2026-12-24",
       "ath": 76.35,
-      "fromAth": -1.41,
+      "fromAth": -2.32,
       "isAth": true,
-      "r1y": 4.7,
-      "r2y": 12.6,
-      "r2yCagr": 6.11
+      "r1y": 3.87,
+      "r2y": 11.5,
+      "r2yCagr": 5.59
     },
     {
       "name": "Axis Midcap Fund Direct Plan - Growth",
@@ -107,14 +107,14 @@
       "name": "Franklin India Focused Equity Fund Direct Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 119.15,
-      "todayDate": "2026-12-23",
+      "todayNav": 118.02,
+      "todayDate": "2026-12-24",
       "ath": 128.78,
-      "fromAth": -7.48,
+      "fromAth": -8.36,
       "isAth": false,
-      "r1y": -5.11,
-      "r2y": 0.98,
-      "r2yCagr": 0.49
+      "r1y": -5.73,
+      "r2y": 0.15,
+      "r2yCagr": 0.08
     },
     {
       "name": "Franklin India Smaller Companies Fund Direct Growth",
@@ -133,14 +133,14 @@
       "name": "HDFC Flexi Cap Fund - Direct Plan - Growth Option",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 2446.15,
-      "todayDate": "2026-12-23",
+      "todayNav": 2425.28,
+      "todayDate": "2026-12-24",
       "ath": 2478.87,
-      "fromAth": -1.32,
+      "fromAth": -2.16,
       "isAth": true,
-      "r1y": 7.81,
-      "r2y": 20.63,
-      "r2yCagr": 9.83
+      "r1y": 7.01,
+      "r2y": 19.8,
+      "r2yCagr": 9.45
     },
     {
       "name": "HDFC Mid-Cap Opportunities Fund - Direct Plan - Growth",
@@ -159,14 +159,14 @@
       "name": "HDFC Value Fund - Direct Plan - Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 930.13,
-      "todayDate": "2026-12-23",
+      "todayNav": 921.26,
+      "todayDate": "2026-12-24",
       "ath": 942.91,
-      "fromAth": -1.36,
+      "fromAth": -2.3,
       "isAth": true,
-      "r1y": 7.42,
-      "r2y": 17.85,
-      "r2yCagr": 8.56
+      "r1y": 6.55,
+      "r2y": 16.63,
+      "r2yCagr": 7.99
     },
     {
       "name": "ICICI Prudential Business Cycle Fund Direct Growth",
@@ -211,14 +211,14 @@
       "name": "ICICI Prudential Value Fund Direct Plan - Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 532.07,
-      "todayDate": "2026-12-23",
+      "todayNav": 527.31,
+      "todayDate": "2026-12-24",
       "ath": 551.95,
-      "fromAth": -3.6,
+      "fromAth": -4.46,
       "isAth": true,
-      "r1y": -3.43,
-      "r2y": 10.6,
-      "r2yCagr": 5.17
+      "r1y": -3.95,
+      "r2y": 9.62,
+      "r2yCagr": 4.7
     },
     {
       "name": "Mirae Asset Emerging Bluechip Fund Direct Plan - Growth",
@@ -237,14 +237,14 @@
       "name": "Mirae Asset Large Cap Fund Direct Plan - Growth",
       "type": "INDIAN",
       "error": false,
-      "todayNav": 38.76,
-      "todayDate": "2026-12-23",
+      "todayNav": 39.23,
+      "todayDate": "2026-12-24",
       "ath": 56.26,
-      "fromAth": -31.1,
+      "fromAth": -30.27,
       "isAth": false,
-      "r1y": -10.61,
-      "r2y": 58.25,
-      "r2yCagr": 25.8
+      "r1y": -9.14,
+      "r2y": 60.62,
+      "r2yCagr": 26.74
     },
     {
       "name": "Nippon India Focused Equity Fund Direct Growth",
