@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2027-01-01 09:06 UTC",
+  "generatedAt": "2027-01-01 17:52 UTC",
   "indices": [
     {
       "name": "BSE Sensex",
       "ticker": "^BSESN",
       "error": false,
-      "level": 82114.66,
+      "level": 82228.83,
       "date": "2027-01-01",
       "ath": 85836.12,
-      "fromAth": -4.34,
+      "fromAth": -4.2,
       "isAth": true,
-      "r1y": -3.61,
-      "r2y": 4.59,
-      "r2yCagr": 2.27
+      "r1y": -3.47,
+      "r2y": 4.74,
+      "r2yCagr": 2.34
     },
     {
       "name": "Nifty 50",
       "ticker": "^NSEI",
       "error": false,
-      "level": 25272.1,
+      "level": 25275.5,
       "date": "2027-01-01",
       "ath": 26328.55,
-      "fromAth": -4.01,
+      "fromAth": -4.0,
       "isAth": true,
-      "r1y": -3.34,
-      "r2y": 6.44,
-      "r2yCagr": 3.17
+      "r1y": -3.33,
+      "r2y": 6.45,
+      "r2yCagr": 3.18
     },
     {
       "name": "Nifty Midcap 100",
@@ -184,15 +184,7 @@
     {
       "name": "ICICI Prudential Flexicap Fund Direct Growth",
       "type": "INDIAN",
-      "error": false,
-      "todayNav": 20.56,
-      "todayDate": "2026-12-24",
-      "ath": 20.56,
-      "fromAth": 0.0,
-      "isAth": true,
-      "r1y": 4.67,
-      "r2y": 12.93,
-      "r2yCagr": 6.27
+      "error": true
     },
     {
       "name": "ICICI Prudential Bluechip Fund Direct Plan - Growth",
