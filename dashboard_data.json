@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2027-01-01 23:04 UTC",
+  "generatedAt": "2027-01-02 04:20 UTC",
   "indices": [
     {
       "name": "BSE Sensex",
       "ticker": "^BSESN",
       "error": false,
-      "level": 82249.19,
-      "date": "2026-12-31",
+      "level": 82154.55,
+      "date": "2027-01-01",
       "ath": 85836.12,
-      "fromAth": -4.18,
+      "fromAth": -4.29,
       "isAth": true,
-      "r1y": -3.49,
-      "r2y": 5.26,
-      "r2yCagr": 2.6
+      "r1y": -3.56,
+      "r2y": 4.65,
+      "r2yCagr": 2.3
     },
     {
       "name": "Nifty 50",
       "ticker": "^NSEI",
       "error": false,
-      "level": 25309.9,
-      "date": "2026-12-31",
+      "level": 25275.5,
+      "date": "2027-01-01",
       "ath": 26328.55,
-      "fromAth": -3.87,
+      "fromAth": -4.0,
       "isAth": true,
-      "r1y": -3.14,
-      "r2y": 7.04,
-      "r2yCagr": 3.46
+      "r1y": -3.33,
+      "r2y": 6.45,
+      "r2yCagr": 3.18
     },
     {
       "name": "Nifty Midcap 100",
@@ -197,15 +197,7 @@
     {
       "name": "ICICI Prudential Bluechip Fund Direct Plan - Growth",
       "type": "INDIAN",
-      "error": false,
-      "todayNav": 36.37,
-      "todayDate": "2026-12-24",
-      "ath": 36.37,
-      "fromAth": 0.0,
-      "isAth": true,
-      "r1y": 4.67,
-      "r2y": 12.93,
-      "r2yCagr": 6.27
+      "error": true
     },
     {
       "name": "ICICI Prudential Value Fund Direct Plan - Growth",
