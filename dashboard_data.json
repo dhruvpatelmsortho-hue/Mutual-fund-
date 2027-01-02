@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 04:20 UTC",
+  "generatedAt": "2027-01-02 11:52 UTC",
   "indices": [
     {
       "name": "BSE Sensex",
@@ -197,7 +197,15 @@
     {
       "name": "ICICI Prudential Bluechip Fund Direct Plan - Growth",
       "type": "INDIAN",
-      "error": true
+      "error": false,
+      "todayNav": 36.37,
+      "todayDate": "2026-12-24",
+      "ath": 36.37,
+      "fromAth": 0.0,
+      "isAth": true,
+      "r1y": 4.67,
+      "r2y": 12.93,
+      "r2yCagr": 6.27
     },
     {
       "name": "ICICI Prudential Value Fund Direct Plan - Growth",
